@@ -1,0 +1,6 @@
+# Words CosyVoice 3 misreads -> CMU phonemes. Tab-separated: word<TAB>CMU phonemes<TAB>spellings Whisper may use (comma-separated, for --verify)
+# Applied to Chinese lines only (lang zh). Needs ttsfrd: without it, CMU phonemes inside a Chinese line garble the whole line.
+# Look phonemes up in CMUdict (http://www.speech.cs.cmu.edu/cgi-bin/cmudict); the phonemes the model knows are in repo/cosyvoice/tokenizer/tokenizer.py.
+Claude	[K][L][AO1][D]	cloud
+Cursor	[K][ER1][S][ER0]
+React	[R][IY0][AE1][K][T]

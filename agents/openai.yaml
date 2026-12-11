@@ -1,0 +1,5 @@
+interface:
+  display_name: "CosyVoice 3 TTS (local)"
+  short_description: "Clone your voice and read lines locally with CosyVoice 3, dialects included"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+cosyvoice3-tts-output/
+# never commit models, runtimes or voice recordings
+models/
+repo/
+.venv*/
+xpu-constraints.txt
+*.pt
+*.onnx
+*.safetensors
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
